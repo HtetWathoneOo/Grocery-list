@@ -1,0 +1,6 @@
+{
+  "name": "My Grocery List",
+  "description": "A clean, modern personal grocery organizer to create shopping lists, manage items and notes, track purchases, and revisit shopping history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
